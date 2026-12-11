@@ -1,8 +1,8 @@
 {
   "name": "Calendrier du Village",
   "short_name": "Calendrier",
-  "start_url": "./",          // ← au lieu de "/"
-  "scope": "./",              // ← au lieu de "/"
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#fffaf3",
   "theme_color": "#0b3c8d",
